@@ -1,0 +1,37 @@
+// Project tasks configuration. See https://zed.dev/docs/tasks for documentation.
+//
+// Example:
+[
+  {
+    "label": "Compile cpp file",
+    "command": "scripts/compile_from_cc.ps1",
+    "args": ["$ZED_FILE"],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "reveal_target": "dock",
+    "hide": "never",
+    "shell": {
+      "program": "pwsh.exe",
+    },
+    "show_summary": true,
+    "show_command": true,
+    "save": "none",
+  },
+  {
+    "label": "Debug: Attach to process",
+    "command": "echo attach",
+    "debug": {
+      "type": "lldb",
+      "request": "attach",
+      "pid": "${input:pid}"
+    },
+    "inputs": [
+      {
+        "id": "pid",
+        "type": "promptString",
+        "description": "Process ID to attach to"
+      }
+    ]
+  }
+]

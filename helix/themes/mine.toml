@@ -1,0 +1,8 @@
+inherits = "dark_plus"
+
+"ui.background" = { fg = "foreground" }
+"ui.statusline" = { fg = "black", bg = "orange_ui" }
+"ui.bufferline.active" = { fg = "black", bg = "orange_ui" }
+
+[palette]
+orange_ui = "#fdcf46"

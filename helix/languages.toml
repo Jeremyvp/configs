@@ -1,0 +1,32 @@
+[[language]]
+name = "cmake"
+indent = { tab-width = 2, unit = "  " }
+language-servers = [{ name = "neocmakelsp" }]
+
+[language-server.neocmakelsp]
+command = "neocmakelsp"
+args = ["stdio"]
+
+
+
+[[language]]
+name = "cpp"
+auto-format = true
+indent = { tab-width = 2, unit = "  " }
+formatter = { command = "clang-format" }
+
+
+
+
+[language-server.powershell-editor-services]
+command = "pwsh"
+args = [
+  "-NoProfile",
+  "-NoLogo",
+  "-Command",
+  "D:/Programs/powershell-editor-services/PowerShellEditorServices/Start-EditorServices.ps1  -HostName Helix -HostProfileId Helix -HostVersion 1.0.0 -LogPath D:/Programs/powershell-editor-services/logs.txt  -LogLevel Trace -Stdio -SessionDetailsPath D:/Programs/powershell-editor-services/session.json" 
+]
+
+[[language]]
+name = "powershell"
+language-servers = ["powershell-editor-services"]

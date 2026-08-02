@@ -1,0 +1,17 @@
+[plugin]
+deps = []
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:dracula"
+rev = "1a5f787"
+hash = "fee9eeb8bf3ac3ed251812cbc0452bbd"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "1a5f787"
+hash = "5ebc8659108fcb68fe853e523115ed3c"
+
+[[flavor.deps]]
+use = "Raideeen/dimidium"
+rev = "a9a7a22"
+hash = "4f3c5eee51419d403cfcdf48b24065bc"

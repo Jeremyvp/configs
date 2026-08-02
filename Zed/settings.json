@@ -1,0 +1,165 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "format_on_save": "on",
+  "base_keymap": "VSCode",
+  "vim": {
+    "highlight_on_yank_duration": 300,
+  },
+  "go_to_definition_fallback": "none",
+  "cli_default_open_behavior": "existing_window",
+  "git_panel": {
+    "tree_view": true,
+  },
+  "diff_view_style": "split",
+  "languages": {
+    "C++": {
+      "inlay_hints": {
+        "show_background": true,
+        "enabled": true,
+      },
+    },
+  },
+  "agent": {
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5.3-codex",
+      "enable_thinking": true,
+      "effort": "high",
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "tab_size": 2,
+  "buffer_line_height": "comfortable",
+  "buffer_font_family": "Cascadia Code",
+  "buffer_font_weight": 400.0,
+  "terminal": {
+    "font_family": "Hack Nerd Font Mono",
+    "shell": {
+      "with_arguments": {
+        "program": "pwsh.exe",
+        "args": [
+          "-NoExit",
+          "-Command",
+          "& 'C:\\Program Files\\Microsoft Visual Studio\\18\\Professional\\Common7\\Tools\\Launch-VsDevShell.ps1' -Arch Amd64 -SkipAutomaticLocation",
+        ],
+      },
+    },
+  },
+  "minimap": {
+    "thumb_border": "full",
+  },
+  "which_key": {
+    "delay_ms": 0,
+    "enabled": true,
+  },
+  "edit_predictions": {
+    "provider": "zed",
+  },
+  "semantic_tokens": "combined",
+  "relative_line_numbers": "enabled",
+  "helix_mode": true,
+  "diagnostics": {
+    "inline": {
+      "enabled": true,
+    },
+  },
+  "ui_font_family": ".ZedSans",
+  "vim_mode": false,
+  "ui_font_size": 17.0,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "VSCode Dark Modern",
+  },
+  "theme_overrides": {
+    "VSCode Dark Modern": {
+      "syntax": {
+        "namespace": {
+          "color": "#b6cce3",
+        },
+        "preproc": {
+          "font_style": "italic",
+          "color": "#999999",
+        },
+        "type.builtin": {
+          "color": "#569CD6",
+        },
+      },
+    },
+  },
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      {
+        "token_type": "class",
+        "token_modifiers": ["constructorOrDestructor"],
+        "style": ["function"],
+      },
+      {
+        "token_type": "class",
+        "token_modifiers": ["deduced"],
+        "style": ["keyword"],
+      },
+      {
+        "token_type": "enumMember",
+        "style": ["number"],
+      },
+      {
+        "token_type": "function",
+        "token_modifiers": ["globalScope"],
+        "style": ["namespace"],
+      },
+      {
+        "token_type": "macro",
+        "foreground_color": "#C586C0",
+        "font_style": "italic",
+      },
+      {
+        "token_type": "method",
+        "style": ["function"],
+      },
+      {
+        "token_type": "parameter",
+        "token_modifiers": ["declaration"],
+        "style": ["variable"],
+      },
+      {
+        "token_type": "property",
+        "token_modifiers": ["classScope"],
+        "style": ["keyword.control"],
+      },
+      {
+        "token_type": "type",
+        "token_modifiers": ["deduced"],
+        "style": ["keyword"],
+      },
+      {
+        "token_type": "typeParameter",
+        "foreground_color": "#80db5c",
+      },
+      {
+        "token_type": "variable",
+        "style": ["variable"],
+      },
+    ],
+  },
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": [
+          "--clang-tidy",
+          "--enable-config",
+          "--header-insertion=iwyu",
+        ],
+      },
+    },
+  },
+}

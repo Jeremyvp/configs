@@ -1,0 +1,63 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "(VimControl && !menu)",
+    "bindings": {
+      "space": null,
+    },
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-j": "search::SelectNextMatch"
+    }
+  },
+  {
+    "context": "VimControl && !menu",
+    "unbind": {
+      "ctrl-j": "vim::Down"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-k": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "shift-f3": "search::SelectPreviousMatch"
+    }
+  },
+  {
+    "context": "vim_mode==helix_normal",
+    "bindings": {
+      "ctrl-j": "vim::GoToNextReference"
+    }
+  },
+  {
+    "context": "vim_mode==helix_normal",
+    "bindings": {
+      "ctrl-k": "vim::GoToPreviousReference"
+    }
+  },
+  {
+    "context": "vim_mode==helix_normal",
+    "bindings": {
+      "g ;": "editor::SwitchSourceHeader"
+    }
+  },
+  {
+    "context": "(vim_mode == helix_normal || vim_mode == helix_select) && !menu",
+    "unbind": {
+      "g a": "pane::AlternateFile"
+    }
+  }
+]
