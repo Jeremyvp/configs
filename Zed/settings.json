@@ -7,23 +7,27 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "format_on_save": "on",
+  "proxy": "",
+  "format_on_save": "modifications",
+  "prettier": {
+    "allowed": false
+  },
   "base_keymap": "VSCode",
   "vim": {
-    "highlight_on_yank_duration": 300,
+    "highlight_on_yank_duration": 300
   },
   "go_to_definition_fallback": "none",
   "cli_default_open_behavior": "existing_window",
   "git_panel": {
-    "tree_view": true,
+    "tree_view": true
   },
   "diff_view_style": "split",
   "languages": {
     "C++": {
       "inlay_hints": {
         "show_background": true,
-        "enabled": true,
-      },
+        "enabled": true
+      }
     },
   },
   "agent": {
@@ -31,37 +35,33 @@
       "provider": "copilot_chat",
       "model": "gpt-5.3-codex",
       "enable_thinking": true,
-      "effort": "high",
+      "effort": "high"
     },
     "favorite_models": [],
-    "model_parameters": [],
+    "model_parameters": []
   },
   "tab_size": 2,
   "buffer_line_height": "comfortable",
   "buffer_font_family": "Cascadia Code",
   "buffer_font_weight": 400.0,
   "terminal": {
-    "font_family": "Hack Nerd Font Mono",
+    "font_family": "FiraCode Nerd Font Mono",
     "shell": {
       "with_arguments": {
         "program": "pwsh.exe",
-        "args": [
-          "-NoExit",
-          "-Command",
-          "& 'C:\\Program Files\\Microsoft Visual Studio\\18\\Professional\\Common7\\Tools\\Launch-VsDevShell.ps1' -Arch Amd64 -SkipAutomaticLocation",
-        ],
-      },
-    },
+        "args": []
+      }
+    }
   },
   "minimap": {
-    "thumb_border": "full",
+    "thumb_border": "full"
   },
-  "which_key": {
+  "which_key":{
     "delay_ms": 0,
-    "enabled": true,
+    "enabled": true
   },
   "edit_predictions": {
-    "provider": "zed",
+    "provider": "zed"
   },
   "semantic_tokens": "combined",
   "relative_line_numbers": "enabled",
@@ -83,6 +83,10 @@
   "theme_overrides": {
     "VSCode Dark Modern": {
       "syntax": {
+        "attribute": {
+          "font_style": "italic",
+          "color": "#cccccc"
+        },
         "namespace": {
           "color": "#b6cce3",
         },
@@ -91,10 +95,10 @@
           "color": "#999999",
         },
         "type.builtin": {
-          "color": "#569CD6",
-        },
-      },
-    },
+          "color": "#569CD6"
+        }
+      }
+    }
   },
   "global_lsp_settings": {
     "semantic_token_rules": [
@@ -118,9 +122,14 @@
         "style": ["namespace"],
       },
       {
+        "token_type": "function",
+        "token_modifiers": ["fileScope"],
+        "style": ["namespace"],
+      },
+      {
         "token_type": "macro",
         "foreground_color": "#C586C0",
-        "font_style": "italic",
+        "font_style": "italic"
       },
       {
         "token_type": "method",
@@ -143,7 +152,7 @@
       },
       {
         "token_type": "typeParameter",
-        "foreground_color": "#80db5c",
+        "foreground_color": "#80db5c"
       },
       {
         "token_type": "variable",
@@ -157,9 +166,9 @@
         "arguments": [
           "--clang-tidy",
           "--enable-config",
-          "--header-insertion=iwyu",
+          "--header-insertion=iwyu"
         ],
       },
     },
-  },
+  }
 }
