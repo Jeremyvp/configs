@@ -19,12 +19,13 @@ formatter = { command = "clang-format" }
 
 
 [language-server.powershell-editor-services]
-command = "pwsh"
+command = "powershell.exe"
 args = [
   "-NoProfile",
   "-NoLogo",
+  "-ExecutionPolicy", "Bypass",
   "-Command",
-  "D:/Programs/powershell-editor-services/PowerShellEditorServices/Start-EditorServices.ps1  -HostName Helix -HostProfileId Helix -HostVersion 1.0.0 -LogPath D:/Programs/powershell-editor-services/logs.txt  -LogLevel Trace -Stdio -SessionDetailsPath D:/Programs/powershell-editor-services/session.json" 
+  "& 'D:/Programs/powershell-editor-services/PowerShellEditorServices/Start-EditorServices.ps1'  -HostName Helix -HostProfileId Helix -HostVersion 1.0.0 -LogPath D:/Programs/powershell-editor-services/logs.txt  -LogLevel Trace -Stdio -SessionDetailsPath D:/Programs/powershell-editor-services/session.json" 
 ]
 
 [[language]]

@@ -30,8 +30,8 @@ border_style  = { fg = "#cccccc" }
 # : Tabs {{{
 
 [tabs]
-active   = { fg = "#282a36", bg = "#fdcf46", bold = true }
-inactive = { fg = "#fdcf46", bg = "#44475a" }
+active   = { fg = "#282a36", bg = "#ffbb00", bold = true }
+inactive = { fg = "#ffbb00", bg = "#44475a" }
 
 # : }}}
 
@@ -40,8 +40,8 @@ inactive = { fg = "#fdcf46", bg = "#44475a" }
 
 [mode]
 
-normal_main = { fg = "#282a36", bg = "#fdcf46", bold = true }
-normal_alt  = { fg = "#fdcf46", bg = "#44475a" }
+normal_main = { fg = "#282a36", bg = "#ffbb00", bold = true }
+normal_alt  = { fg = "#ffbb00", bg = "#44475a" }
 
 # Select mode
 select_main = { fg = "#282a36", bg = "#8be9fd", bold = true }
@@ -59,7 +59,7 @@ unset_alt  = { fg = "#ffb86c", bg = "#44475a" }
 [status]
 # Permissions
 perm_sep   = { fg = "#7282b5" }
-perm_type  = { fg = "#fdcf46" }
+perm_type  = { fg = "#ffbb00" }
 perm_read  = { fg = "#f1fa8c" }
 perm_write = { fg = "#ff5555" }
 perm_exec  = { fg = "#50fa7b" }
@@ -75,7 +75,7 @@ progress_error  = { fg = "#f1fa8c", bg = "#ff5555" }
 # : Pick {{{
 
 [pick]
-border   = { fg = "#fdcf46" }
+border   = { fg = "#ffbb00" }
 active   = { fg = "#ff79c6", bold = true }
 inactive = {}
 
@@ -85,7 +85,7 @@ inactive = {}
 # : Input {{{
 
 [input]
-border   = { fg = "#fdcf46" }
+border   = { fg = "#ffbb00" }
 title    = {}
 value    = {}
 selected = { reversed = true }
@@ -96,7 +96,7 @@ selected = { reversed = true }
 # : Completion {{{
 
 [cmp]
-border = { fg = "#fdcf46" }
+border = { fg = "#ffbb00" }
 
 # : }}}
 
@@ -104,7 +104,7 @@ border = { fg = "#fdcf46" }
 # : Tasks {{{
 
 [tasks]
-border  = { fg = "#fdcf46" }
+border  = { fg = "#ffbb00" }
 title   = {}
 hovered = { fg = "#ff79c6", bold = true }
 
@@ -138,8 +138,8 @@ footer  = { fg = "#44475a", bg = "#f8f8f2" }
 # : Spotter {{{
 
 [spot]
-border   = { fg = "#fdcf46" }
-title    = { fg = "#fdcf46" }
+border   = { fg = "#ffbb00" }
+title    = { fg = "#ffbb00" }
 tbl_col  = { fg = "#8be9fd" }
 tbl_cell = { fg = "#ff79c6", bg = "#63667d" }
 
@@ -173,7 +173,7 @@ rules = [
 	{ mime = "vfs/{absent,stale}", fg = "#8998c9" },
 	# Fallback
 	{ url = "*", fg = "#f8f8f2" },
-	{ url = "*/", fg = "#fdcf46" },
+	{ url = "*/", fg = "#ffbb00" },
 ]
 
 # : }}}
@@ -183,8 +183,8 @@ rules = [
 dirs = [
 	{ name = ".config", text = "", fg = "#ff79c6" },
 	{ name = ".git", text = "", fg = "#8be9fd" },
-	{ name = ".github", text = "", fg = "#fdcf46" },
-	{ name = ".npm", text = "", fg = "#fdcf46" },
+	{ name = ".github", text = "", fg = "#ffbb00" },
+	{ name = ".npm", text = "", fg = "#ffbb00" },
 	{ name = "Desktop", text = "", fg = "#8be9fd" },
 	{ name = "Development", text = "", fg = "#8be9fd" },
 	{ name = "Documents", text = "", fg = "#8be9fd" },
@@ -208,8 +208,8 @@ conds = [
 	{ if = "dummy", text = "", fg = "#ff5555" },
 
 	# Fallback
-	{ if = "dir & hovered", text = "", fg = "#fdcf46" },
-	{ if = "dir", text = "", fg = "#fdcf46" },
+	{ if = "dir & hovered", text = "", fg = "#ffbb00" },
+	{ if = "dir", text = "", fg = "#ffbb00" },
 	{ if = "exec", text = "", fg = "#50fa7b" },
 	{ if = "!dir", text = "", fg = "#f8f8f2" },
 ]

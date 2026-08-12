@@ -5,4 +5,4 @@ inherits = "dark_plus"
 "ui.bufferline.active" = { fg = "black", bg = "orange_ui" }
 
 [palette]
-orange_ui = "#fdcf46"
+orange_ui = "#ffbb00"
