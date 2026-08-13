@@ -7,12 +7,28 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "proxy": "",
+  "show_edit_predictions": false,
+  "edit_predictions": {
+    "provider": "copilot"
+  },
+  "agent": {
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5.3-codex",
+      "enable_thinking": true,
+      "effort": "high"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "agent_servers": {
+    
+  },
   "format_on_save": "modifications",
   "prettier": {
     "allowed": false
   },
-  "base_keymap": "VSCode",
+  "base_keymap": "Zed",
   "vim": {
     "highlight_on_yank_duration": 300
   },
@@ -30,28 +46,12 @@
       }
     },
   },
-  "agent": {
-    "default_model": {
-      "provider": "copilot_chat",
-      "model": "gpt-5.3-codex",
-      "enable_thinking": true,
-      "effort": "high"
-    },
-    "favorite_models": [],
-    "model_parameters": []
-  },
   "tab_size": 2,
   "buffer_line_height": "comfortable",
   "buffer_font_family": "Cascadia Code",
   "buffer_font_weight": 400.0,
   "terminal": {
-    "font_family": "FiraCode Nerd Font Mono",
-    "shell": {
-      "with_arguments": {
-        "program": "pwsh.exe",
-        "args": []
-      }
-    }
+    "font_family": "FiraCode Nerd Font Mono"
   },
   "minimap": {
     "thumb_border": "full"
@@ -59,9 +59,6 @@
   "which_key":{
     "delay_ms": 0,
     "enabled": true
-  },
-  "edit_predictions": {
-    "provider": "zed"
   },
   "semantic_tokens": "combined",
   "relative_line_numbers": "enabled",
@@ -72,7 +69,7 @@
     },
   },
   "ui_font_family": ".ZedSans",
-  "vim_mode": false,
+  "vim_mode": true,
   "ui_font_size": 17.0,
   "buffer_font_size": 15,
   "theme": {
